@@ -1,0 +1,22 @@
+# Versioned tmux layouts. Keep changes reviewable.
+[defaults]
+socket = "tmux-layouts"
+history_limit = 50000
+
+[layouts.dev]
+description = "Editor, shell, and log tail for daily work"
+root = "~/src/app"
+windows = ["editor", "shell", "logs"]
+focus = "editor"
+
+[layouts.review]
+description = "Diff, tests, and notes for review passes"
+root = "~/src/app"
+windows = ["diff", "tests", "notes"]
+focus = "diff"
+
+[layouts.ops]
+description = "Watch, tail, and incident notes for on-call"
+root = "~/src/ops"
+windows = ["watch", "tail", "notes"]
+focus = "watch"
